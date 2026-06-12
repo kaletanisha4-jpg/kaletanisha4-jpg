@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi, I'm Tanisha Kale 👋
 
-<!--
-**kaletanisha4-jpg/kaletanisha4-jpg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE Student at RBU Nagpur
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Currently learning Data Structures & Algorithms using C++
+- Learning Web Development
+- Learning Git & GitHub
+- GSSoC Contributor
+- Interested in Open Source Development
+- Practicing Linux Commands
+- Basic knowledge of OOPs in Java
+- Comfortable with C, HTML and CSS
+- Preparing for Competitive Programming
+- Solving LeetCode problems regularly
+
+## Current Focus
+
+- DSA using C++
+- LeetCode
+- Git & GitHub
+- Web Development
+- Open Source Contributions
+
+## Tech Stack
+
+- C
+- C++
+- Java
+- HTML
+- CSS
+- Git
+- GitHub
+- Linux
+
+## Goals
+
+- Solve 300+ DSA Problems
+- Become consistent with Competitive Programming
+- Contribute actively to Open Source
+- Build meaningful projects
+- Strengthen Core CS Fundamentals
+
+## Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/tanisha-kale-8a579a373
