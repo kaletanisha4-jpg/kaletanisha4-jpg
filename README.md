@@ -7,13 +7,9 @@
 - Currently learning Data Structures & Algorithms using C++
 - Learning Web Development
 - Learning Git & GitHub
-- GSSoC Contributor
-- Interested in Open Source Development
-- Practicing Linux Commands
 - Basic knowledge of OOPs in Java
 - Comfortable with C, HTML and CSS
 - Preparing for Competitive Programming
-- Solving LeetCode problems regularly
 
 ## Current Focus
 
