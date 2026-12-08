@@ -21,7 +21,6 @@
 - LeetCode
 - Git & GitHub
 - Web Development
-- Open Source Contributions
 
 ## Tech Stack
 
@@ -38,7 +37,7 @@
 
 - Solve 300+ DSA Problems
 - Become consistent with Competitive Programming
-- Contribute actively to Open Source
+- Aspiring Full Stack Developer
 - Build meaningful projects
 - Strengthen Core CS Fundamentals
 
